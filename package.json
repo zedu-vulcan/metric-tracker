@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "node initiate && prisma generate && next dev",
-    "build": "node initiate && prisma generate && next build",
-    "start": "node initiate && prisma generate && next start -p ${PORT:-3000}",
+    "dev": "node init && node initiate && prisma generate && next dev",
+    "build": "node init && node initiate && prisma generate && next build",
+    "start": "node init && node initiate && prisma generate && next start -p ${PORT:-3000}",
     "lint": "next lint",
     "db:generate": "prisma generate",
     "db:migrate": "prisma migrate dev",
